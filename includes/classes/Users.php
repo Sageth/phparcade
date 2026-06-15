@@ -377,19 +377,19 @@ class Users
     }
     public static function userVerifyPassword($username, $password)
     {
-        /* Check if you're still using MD5. If you are, regenerate it as PHP Default's password algorithm */
-        if (self::userGetPassword($username) === self::userPasswordMD5($password)) {
-            self::userGeneratePassword($username, $password);
-        }
-
-        /* Store your encrypted password in $hash */
+        /* Fetch the stored hash once; re-fetch only happens implicitly when we rewrite it below */
         $hash = self::userGetPassword($username);
 
+        /* Check if you're still using MD5. If you are, regenerate it as PHP Default's password algorithm */
+        if ($hash === self::userPasswordMD5($password)) {
+            $hash = self::userGeneratePassword($username, $password);
+        }
+
         /* Verify password */
-        if (password_verify($password, self::userGetPassword($username))) {
+        if (password_verify($password, $hash)) {
 
             /* Login successful. Regenerate password hash if needed */
-            if (password_needs_rehash(self::userGetPassword($username), PASSWORD_DEFAULT)) {
+            if (password_needs_rehash($hash, PASSWORD_DEFAULT)) {
                 $hash = self::userGeneratePassword($username, $password);
             }
 

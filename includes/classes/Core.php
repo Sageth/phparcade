@@ -167,11 +167,11 @@ use PDO;
         {
             if (null !== self::$dbconfig) {
                 return self::$dbconfig;
-            } else {
-                $stmt = mySQL::getConnection()->prepare("CALL sp_Config_Get();");
-                $stmt->execute();
             }
-            return $stmt->fetchAll(PDO::FETCH_KEY_PAIR);
+            $stmt = mySQL::getConnection()->prepare("CALL sp_Config_Get();");
+            $stmt->execute();
+            self::$dbconfig = $stmt->fetchAll(PDO::FETCH_KEY_PAIR);
+            return self::$dbconfig;
         }
 
         public static function getInstance()

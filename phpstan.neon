@@ -1,0 +1,15 @@
+includes:
+    - phpstan-baseline.neon
+
+parameters:
+    level: 2
+    paths:
+        - includes
+        - Zdmin
+        - index.php
+        - cfg.php
+        - robots.php
+    scanFiles:
+        - phpstan-constants.php
+    bootstrapFiles:
+        - vendor/autoload.php

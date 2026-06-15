@@ -1,0 +1,163 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Variable \$files might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: Zdmin/index.php
+
+		-
+			message: '#^Deprecated in PHP 8\.0\: Required parameter \$advertisername follows optional parameter \$id\.$#'
+			identifier: parameter.requiredAfterOptional
+			count: 1
+			path: includes/classes/Ads.php
+
+		-
+			message: '#^Deprecated in PHP 8\.0\: Required parameter \$code follows optional parameter \$id\.$#'
+			identifier: parameter.requiredAfterOptional
+			count: 1
+			path: includes/classes/Ads.php
+
+		-
+			message: '#^Deprecated in PHP 8\.0\: Required parameter \$comment follows optional parameter \$id\.$#'
+			identifier: parameter.requiredAfterOptional
+			count: 1
+			path: includes/classes/Ads.php
+
+		-
+			message: '#^Deprecated in PHP 8\.0\: Required parameter \$location follows optional parameter \$id\.$#'
+			identifier: parameter.requiredAfterOptional
+			count: 1
+			path: includes/classes/Ads.php
+
+		-
+			message: '#^Deprecated in PHP 8\.0\: Required parameter \$name follows optional parameter \$id\.$#'
+			identifier: parameter.requiredAfterOptional
+			count: 1
+			path: includes/classes/Ads.php
+
+		-
+			message: '#^Variable \$act in isset\(\) always exists and is not nullable\.$#'
+			identifier: isset.variable
+			count: 1
+			path: includes/classes/Core.php
+
+		-
+			message: '#^Variable \$metadata might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: includes/classes/Core.php
+
+		-
+			message: '#^Deprecated in PHP 8\.0\: Required parameter \$content follows optional parameter \$id\.$#'
+			identifier: parameter.requiredAfterOptional
+			count: 1
+			path: includes/classes/Pages.php
+
+		-
+			message: '#^Deprecated in PHP 8\.0\: Required parameter \$description follows optional parameter \$id\.$#'
+			identifier: parameter.requiredAfterOptional
+			count: 1
+			path: includes/classes/Pages.php
+
+		-
+			message: '#^Deprecated in PHP 8\.0\: Required parameter \$keywords follows optional parameter \$id\.$#'
+			identifier: parameter.requiredAfterOptional
+			count: 1
+			path: includes/classes/Pages.php
+
+		-
+			message: '#^Deprecated in PHP 8\.0\: Required parameter \$title follows optional parameter \$id\.$#'
+			identifier: parameter.requiredAfterOptional
+			count: 1
+			path: includes/classes/Pages.php
+
+		-
+			message: '#^Deprecated in PHP 8\.0\: Required parameter \$ip follows optional parameter \$gameid\.$#'
+			identifier: parameter.requiredAfterOptional
+			count: 1
+			path: includes/classes/Scores.php
+
+		-
+			message: '#^Deprecated in PHP 8\.0\: Required parameter \$link follows optional parameter \$score\.$#'
+			identifier: parameter.requiredAfterOptional
+			count: 2
+			path: includes/classes/Scores.php
+
+		-
+			message: '#^Deprecated in PHP 8\.0\: Required parameter \$playerid follows optional parameter \$gameid\.$#'
+			identifier: parameter.requiredAfterOptional
+			count: 2
+			path: includes/classes/Scores.php
+
+		-
+			message: '#^Deprecated in PHP 8\.0\: Required parameter \$score follows optional parameter \$gameid\.$#'
+			identifier: parameter.requiredAfterOptional
+			count: 2
+			path: includes/classes/Scores.php
+
+		-
+			message: '#^Deprecated in PHP 8\.0\: Required parameter \$sort follows optional parameter \$gameid\.$#'
+			identifier: parameter.requiredAfterOptional
+			count: 2
+			path: includes/classes/Scores.php
+
+		-
+			message: '#^Deprecated in PHP 8\.0\: Required parameter \$time follows optional parameter \$gameid\.$#'
+			identifier: parameter.requiredAfterOptional
+			count: 2
+			path: includes/classes/Scores.php
+
+		-
+			message: '#^Variable \$args on left side of \?\? is never defined\.$#'
+			identifier: nullCoalesce.variable
+			count: 2
+			path: includes/classes/Users.php
+
+		-
+			message: '#^Variable \$mail might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: includes/classes/Users.php
+
+		-
+			message: '#^Variable \$password might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: includes/classes/Users.php
+
+		-
+			message: '#^Variable \$act might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: includes/first.php
+
+		-
+			message: '#^Variable \$dbconfig might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: includes/js/Schema/gamepageschema.php
+
+		-
+			message: '#^Variable \$dt might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: includes/js/Schema/gamepageschema.php
+
+		-
+			message: '#^Variable \$game might not be defined\.$#'
+			identifier: variable.undefined
+			count: 6
+			path: includes/js/Schema/gamepageschema.php
+
+		-
+			message: '#^Variable \$dbconfig might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: includes/js/Schema/pageschema.php
+
+		-
+			message: '#^Anonymous function has an unused use \$foundMatch\.$#'
+			identifier: closure.unusedUse
+			count: 2
+			path: index.php
