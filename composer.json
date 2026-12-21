@@ -7,7 +7,7 @@
     "ext-json": "*",
     "ext-pdo": "*",
     "ext-posix": "*",
-    "google/recaptcha": "1.*",
+    "google/recaptcha": "2.*",
     "phpmailer/phpmailer": "~7.0",
     "phroute/phroute": "^2.1"
   },
